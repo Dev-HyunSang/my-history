@@ -46,7 +46,7 @@
         <div>
           <img
             class="w-24 h-24 rounded-full flex-shrink-0 object-cover"
-            src="../assets/profile.jpg"
+            src="../assets/profile.png"
             :alt="t('profile.name')"
           />
         </div>
@@ -322,26 +322,26 @@
       <div class="space-y-3 mt-4">
         <div>
           <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('experience.ccdc.position') }}</span>
+            <span class="font-semibold">{{ t('experience.cce2025.position') }}</span>
           </div>
           <p class="text-gray-700 dark:text-gray-300">
-            <a v-if="companyUrl('experience.ccdc')" :href="companyUrl('experience.ccdc')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.ccdc.name') }}</a><template v-else>{{ t('experience.ccdc.name') }}</template>
+            <a v-if="companyUrl('experience.cce2025')" :href="companyUrl('experience.cce2025')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.cce2025.name') }}</a><template v-else>{{ t('experience.cce2025.name') }}</template>
           </p>
-          <p v-for="(task, i) in tasks('experience.ccdc')" :key="i" class="font-semibold pt-1">{{ task }}</p>
-          <router-link v-if="hasDetails('experience.ccdc')" to="/experience/ccdc" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+          <p v-for="(task, i) in tasks('experience.cce2025')" :key="i" class="font-semibold pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('experience.cce2025')" to="/experience/cce2025" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
         </div>
       </div>
       <div class="space-y-3 mt-4">
         <div>
           <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('experience.gdg.position') }}</span>
+            <span class="font-semibold">{{ t('experience.gdg-golang-korea.position') }}</span>
           </div>
           <p class="text-gray-700 dark:text-gray-300">
-            <a v-if="companyUrl('experience.gdg')" :href="companyUrl('experience.gdg')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.gdg.name') }}</a><template v-else>{{ t('experience.gdg.name') }}</template>
+            <a v-if="companyUrl('experience.gdg-golang-korea')" :href="companyUrl('experience.gdg-golang-korea')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.gdg-golang-korea.name') }}</a><template v-else>{{ t('experience.gdg-golang-korea.name') }}</template>
           </p>
-          <p class="text-m text-gray-600 dark:text-gray-400 mt-1">{{ t('experience.gdg.period') }}</p>
-          <p v-for="(task, i) in tasks('experience.gdg')" :key="i" class="font-semibold pt-1">{{ task }}</p>
-          <router-link v-if="hasDetails('experience.gdg')" to="/experience/gdg" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+          <p class="text-m text-gray-600 dark:text-gray-400 mt-1">{{ t('experience.gdg-golang-korea.period') }}</p>
+          <p v-for="(task, i) in tasks('experience.gdg-golang-korea')" :key="i" class="font-semibold pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('experience.gdg-golang-korea')" to="/experience/gdg-golang-korea" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
         </div>
       </div>
     </section>

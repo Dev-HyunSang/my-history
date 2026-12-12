@@ -18,15 +18,11 @@
       <li v-for="(detail, index) in details" :key="index">{{ detail }}</li>
     </ul>
 
-    <div v-if="images.length" class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
-      <img
-        v-for="src in images"
-        :key="src"
-        :src="src"
-        :alt="t(`${base}.name`)"
-        loading="lazy"
-        class="w-full rounded-lg"
-      />
+    <div v-if="landscapes.length" class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+      <img v-for="src in landscapes" :key="src" :src="src" :alt="t(`${base}.name`)" class="w-full aspect-[3/2] object-cover rounded-lg" />
+    </div>
+    <div v-if="portraits.length" class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+      <img v-for="src in portraits" :key="src" :src="src" :alt="t(`${base}.name`)" class="w-full rounded-lg" />
     </div>
   </div>
 </template>
@@ -37,6 +33,9 @@ import { Vue } from 'vue-class-component';
 // 상세 페이지에서만 보여줄 사진. 파일은 public/images/ 아래에 두고 경로를 적는다.
 // 예) 'work.army': ['/images/work/army/1.jpg', '/images/work/army/2.jpg'],
 const IMAGES: Record<string, string[]> = {
+  'experience.pycon_korea': ['/images/pycon/1.JPG', '/images/pycon/2.JPG'],
+  'experience.cce2025': ['/images/cce2025/1.jpg', '/images/cce2025/2.jpg'],
+  'experience.gdg-golang-korea': ['/images/gdg-golang-korea/1.jpg', '/images/gdg-golang-korea/2.JPG', '/images/gdg-golang-korea/3.JPG', '/images/gdg-golang-korea/4.JPG', '/images/gdg-golang-korea/5.JPG', '/images/gdg-golang-korea/6.jpg', '/images/gdg-golang-korea/7.jpg'],
 };
 
 // work / experience 상세 페이지 공용 (/:section/:id)
@@ -49,8 +48,30 @@ export default class WorkDetailView extends Vue {
     return this.$t.bind(this);
   }
 
+  // 사진 경로 → 세로 여부. 로드된 사진만 들어가므로 로드 전에는 표시되지 않음
+  isPortrait: Record<string, boolean> = {};
+
   get images(): string[] {
     return IMAGES[this.base] || [];
+  }
+
+  get landscapes(): string[] {
+    return this.images.filter((src) => this.isPortrait[src] === false);
+  }
+
+  get portraits(): string[] {
+    return this.images.filter((src) => this.isPortrait[src] === true);
+  }
+
+  created(): void {
+    // ponytail: 실제 크기로 판별(EXIF 회전 반영). 사진이 많아지면 IMAGES에 방향을 직접 적는 방식으로
+    this.$watch(() => this.images, (images: string[]) => {
+      images.forEach((src) => {
+        const img = new Image();
+        img.onload = () => { this.isPortrait[src] = img.naturalHeight > img.naturalWidth; };
+        img.src = src;
+      });
+    }, { immediate: true });
   }
 
   get details(): string[] {

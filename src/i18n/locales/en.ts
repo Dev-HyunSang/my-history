@@ -79,7 +79,7 @@ export default {
   },
   experience: {
     title: 'Experience',
-    ccdc: {
+    cce2025: {
       name: '2025 Cyber Conflict Exercise (CCE)',
       url: 'https://cce.cstec.kr/',
       position: 'Public Sector Participant',
@@ -91,7 +91,7 @@ export default {
         'Public Sector: 20th in Preliminaries / 15th in Finals',
       ],
     },
-    gdg: {
+    'gdg-golang-korea': {
       name: 'GDG Golang Korea',
       url: 'https://gdg.community.dev/gdg-golang-korea/',
       position: 'Organizer',

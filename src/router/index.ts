@@ -14,7 +14,7 @@ const routes: Array<RouteRecordRaw> = [
     component: WorkDetailView,
   },
   {
-    path: '/:section(experience)/:id(ccdc|gdg|pycon_korea)',
+    path: '/:section(experience)/:id(cce2025|gdg-golang-korea|pycon_korea)',
     name: 'experience-detail',
     component: WorkDetailView,
   },

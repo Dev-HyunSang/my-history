@@ -74,7 +74,7 @@ export default {
   },
   experience: {
     title: 'Experience',
-    ccdc: {
+    cce2025: {
       name: '2025 사이버공격방어대회',
       url: 'https://cce.cstec.kr/',
       position: '공공부 참가자',
@@ -86,7 +86,7 @@ export default {
         '공공부 예선 20등 / 본선 15등',
       ],
     },
-    gdg: {
+    'gdg-golang-korea': {
       name: 'GDG Golang Korea',
       url: 'https://gdg.community.dev/gdg-golang-korea/',
       position: '오거나이저',
@@ -107,7 +107,7 @@ export default {
       period: '2026.02 ~ 현재',
       tasks: [
         '[1] PyCon Korea 2026 미디어팀 활동',
-        "Email -  park.hyunsang{'@'}python.or.kr",
+        "Email -  park.hyunsang{'@'}python.or.kr & park.hyunsang{'@'}pycon.kr",
       ],
       details: [
         'PyCon Korea 2026 미디어팀 활동',

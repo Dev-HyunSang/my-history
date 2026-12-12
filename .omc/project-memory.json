@@ -1,0 +1,130 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1797082869983,
+  "projectRoot": "/Users/park.hyunsang/dev/personal/my-history",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": "22.x",
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "vue",
+        "version": "3.5.46",
+        "category": "frontend"
+      }
+    ],
+    "packageManager": "yarn",
+    "runtime": "Node.js 22.x"
+  },
+  "build": {
+    "buildCommand": "yarn build",
+    "testCommand": null,
+    "lintCommand": "yarn lint",
+    "devCommand": null,
+    "scripts": {
+      "serve": "vue-cli-service serve",
+      "build": "vue-cli-service build",
+      "lint": "vue-cli-service lint"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "src"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 4,
+      "lastAccessed": 1797082869909,
+      "keyFiles": [
+        "favicon.ico",
+        "index.html",
+        "robots.txt"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 4,
+      "lastAccessed": 1797082869909,
+      "keyFiles": [
+        "favicon.ico",
+        "index.html",
+        "robots.txt"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 6,
+      "lastAccessed": 1797082869914,
+      "keyFiles": [
+        "App.vue",
+        "index.css",
+        "main.ts",
+        "shims-vue.d.ts",
+        "vue-i18n.d.ts"
+      ]
+    },
+    "src/assets": {
+      "path": "src/assets",
+      "purpose": "Static assets",
+      "fileCount": 2,
+      "lastAccessed": 1797082869947,
+      "keyFiles": [
+        "logo.png",
+        "profile.png"
+      ]
+    },
+    "src/views": {
+      "path": "src/views",
+      "purpose": "View templates",
+      "fileCount": 2,
+      "lastAccessed": 1797082869974,
+      "keyFiles": [
+        "HomeView.vue",
+        "WorkDetailView.vue"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/views/WorkDetailView.vue",
+      "accessCount": 5,
+      "lastAccessed": 1795486235360,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
