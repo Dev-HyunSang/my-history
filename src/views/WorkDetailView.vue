@@ -12,7 +12,15 @@
       <p v-if="$te(`${base}.position`)" class="text-lg text-gray-700 dark:text-gray-300">{{ t(`${base}.position`) }}</p>
       <p v-if="$te(`${base}.host`)" class="text-lg text-gray-700 dark:text-gray-300">{{ t(`${base}.host`) }}</p>
       <p v-if="$te(`${base}.period`)" class="text-sm text-gray-600 dark:text-gray-400">{{ t(`${base}.period`) }}</p>
+      <p v-if="$te(`${base}.email`)" class="text-sm text-gray-600 dark:text-gray-400">{{ t('profile.email') }} - <template v-if="$te(`${base}.emailExpired`)">{{ t(`${base}.email`) }} {{ t(`${base}.emailExpired`) }}</template><template v-else><template v-for="(mail, i) in t(`${base}.email`).split(' & ')" :key="mail"><template v-if="i"> & </template><a :href="`mailto:${mail}`" class="underline hover:opacity-70">{{ mail }}</a></template></template></p>
     </header>
+
+    <p v-if="$te(`${base}.description`)" class="mb-4">{{ t(`${base}.description`) }}</p>
+    <p v-if="$te(`${base}.stack`)" class="mb-4 text-sm text-gray-600 dark:text-gray-400">{{ t(`${base}.stack`) }}</p>
+    <p v-if="$te(`${base}.github`) || $te(`${base}.blog`)" class="mb-6 flex gap-4 text-sm">
+      <a v-if="$te(`${base}.github`)" :href="t(`${base}.github`)" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('profile.github') }}</a>
+      <a v-if="$te(`${base}.blog`)" :href="t(`${base}.blog`)" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('profile.blog') }}</a>
+    </p>
 
     <ul class="list-disc pl-5 space-y-3">
       <li v-for="(detail, index) in details" :key="index">{{ detail }}</li>
@@ -38,7 +46,7 @@ const IMAGES: Record<string, string[]> = {
   'experience.gdg-golang-korea': ['/images/gdg-golang-korea/1.jpg', '/images/gdg-golang-korea/2.JPG', '/images/gdg-golang-korea/3.JPG', '/images/gdg-golang-korea/4.JPG', '/images/gdg-golang-korea/5.JPG', '/images/gdg-golang-korea/6.jpg', '/images/gdg-golang-korea/7.jpg'],
 };
 
-// work / experience 상세 페이지 공용 (/:section/:id)
+// work / experience / projects 상세 페이지 공용 (/:section/:id)
 export default class WorkDetailView extends Vue {
   get base(): string {
     return `${this.$route.params.section}.${this.$route.params.id}`;

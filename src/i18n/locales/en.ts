@@ -40,6 +40,13 @@ export default {
       url: 'https://alango.xyz/',
       position: 'Software Engineer',
       period: '2026.09 ~ Present',
+      email: "park.hyunsang{'@'}alango.xyz",
+      tasks: [
+        '[1] Developing a machine learning-based sign language translator for hearing and deaf people',
+      ],
+      details: [
+        'Developing a machine learning-based sign language translator for hearing and deaf people',
+      ],
     },
     army: {
       name: 'ROK Army Cyber Operations Center, O Operations Group',
@@ -49,13 +56,13 @@ export default {
       location: 'Gyeryong, Republic of Korea',
       tasks: [
         '[1] Managed internal/external cyber operation situations and performed initial incident response '
-        + 'for Army operational control units (Army HQ, Operations Command, Corps/Divisions)',
+        + 'for Army operational control units (units directly under Army HQ, Operations Command, Corps/Divisions)',
         '[2] Operated security solutions and equipment including Splunk SIEM, AhnLab SOAR, AhnLab UTM · TMS · IPS · WAF, '
         + 'and Genians NAC to identify and block cyber intrusions on internal/external networks',
       ],
       details: [
         'Managed internal/external cyber operation situations and performed initial incident response '
-        + 'for Army operational control units (Army HQ, Operations Command, Corps/Divisions)',
+        + 'for Army operational control units (units directly under Army HQ, Operations Command, Corps/Divisions)',
         'Operated security solutions and equipment including Splunk SIEM, AhnLab SOAR, AhnLab UTM · TMS · IPS · WAF, '
         + 'and Genians NAC to identify and block cyber intrusions on internal/external networks',
         'Competed in the Public Sector finals of the 2025 Cyber Conflict Exercise (CCE), '
@@ -67,6 +74,8 @@ export default {
       url: 'https://teamgrit.kr',
       position: 'Software Engineer',
       period: '2021.8 - 2023.8',
+      email: "hyun.sang{'@'}teamgrit.kr",
+      emailExpired: '(Expired)',
       tasks: [
         '[1] Developed a media processing system in Go',
         '[2] Wrote internal development documentation guidelines and devised a documentation management process',
@@ -98,11 +107,11 @@ export default {
       period: '2023.01 ~ 2024.03',
       tasks: [
         '[1] Planned and ran events to grow the Go community',
-        '[2] Overall event planning for GopherCon Korea 2023 (Organizing committee / Media team lead / CoC team)',
+        '[2] Overall event planning for GopherCon Korea 2023 (Establishing the organizing committee / Media team lead / CoC team)',
       ],
       details: [
         'Planned and ran events to grow the Go community',
-        'Overall event planning for GopherCon Korea 2023 (Organizing committee / Media team lead / CoC team)',
+        'Overall event planning for GopherCon Korea 2023 (Establishing the organizing committee / Media team lead / CoC team)',
       ],
     },
     pycon_korea: {
@@ -110,12 +119,14 @@ export default {
       url: 'https://www.python.or.kr/',
       position: 'Organizer',
       period: '2026.02 ~ Present',
+      email: "park.hyunsang{'@'}python.or.kr & park.hyunsang{'@'}pycon.kr",
       tasks: [
-        '[1] PyCon Korea 2026 Media Team',
-        "Email -  park.hyunsang{'@'}python.or.kr",
+        '[1] Worked on the PyCon Korea 2026 Media Team',
+        '[2] PyCon Korea 2027 Core Organizer',
       ],
       details: [
-        'PyCon Korea 2026 Media Team',
+        'Worked on the PyCon Korea 2026 Media Team',
+        'PyCon Korea 2027 Core Organizer',
       ],
     },
   },
@@ -131,7 +142,7 @@ export default {
     },
     project2: {
       name: 'My Own Library',
-      description: 'A service for registering and managing the books you own via ISBN barcodes, writing book reviews, and sharing them with other users.',
+      description: 'A service for registering and managing the books you own via ISBN barcodes and other methods, writing book reviews, and sharing them with other users.',
       period: '2026.01 ~ 2026.02',
       stack: 'Golang, Flutter, Docker, Azure(VM · DataBase for MySQL, Cache for Redis), GitHub Actions',
       github: 'https://github.com/dev-hyunsang/my-own-library-backend',
@@ -151,7 +162,7 @@ export default {
     content:
       'We prohibit the unauthorized collection of email addresses posted on this site using '
       + 'email harvesting programs or other technical devices. Please note that unauthorized '
-      + 'collection and use despite this notice may result in criminal prosecution under the '
+      + 'collection and use despite this notice is subject to criminal punishment under the '
       + 'Information and Communications Network Act.',
   },
   language: {

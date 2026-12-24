@@ -40,6 +40,13 @@ export default {
       url: 'https://alango.xyz/',
       position: '소프트웨어 엔지니어',
       period: '2026.09 ~ 현재',
+      email: "park.hyunsang{'@'}alango.xyz",
+      tasks: [
+        '[1] 비장애인과 청각장애인을 위한 머신러닝 기반 수화 번역기 개발',
+      ],
+      details: [
+        '비장애인과 청각장애인을 위한 머신러닝 기반 수화 번역기 개발',
+      ],
     },
     army: {
       name: '육군 사이버작전센터 O작전단',
@@ -62,6 +69,8 @@ export default {
       url: 'https://teamgrit.kr',
       position: '소프트웨어 엔지니어',
       period: '2021.8 - 2023.8',
+      email: "hyun.sang{'@'}teamgrit.kr",
+      emailExpired: '(만료됨)',
       tasks: [
         '[1] Go언어를 이용한 미디어프로세싱 시스템 개발',
         '[2] 사내 개발 문서 가이드라인 작성 및 개발 문서 관리 방안 고안',
@@ -105,12 +114,14 @@ export default {
       url: 'https://www.python.or.kr/',
       position: '오거나이저',
       period: '2026.02 ~ 현재',
+      email: "park.hyunsang{'@'}python.or.kr & park.hyunsang{'@'}pycon.kr",
       tasks: [
         '[1] PyCon Korea 2026 미디어팀 활동',
-        "Email -  park.hyunsang{'@'}python.or.kr & park.hyunsang{'@'}pycon.kr",
+        '[2] PyCon Korea 2027 Core Organizer',
       ],
       details: [
         'PyCon Korea 2026 미디어팀 활동',
+        'PyCon Korea 2027 Core Organizer',
       ],
     },
   },
