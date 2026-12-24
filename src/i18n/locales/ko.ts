@@ -128,7 +128,11 @@ export default {
   projects: {
     title: 'Projects',
     project1: {
-      name: 'VMS(Video Management System) at TeamGRIT, Inc.',
+      name: 'VMS (Video Management System)',
+      badge: '회사 프로젝트',
+      host: '(주) 팀그릿',
+      position: '백엔드 개발',
+      note: '사내 프로젝트로 코드는 비공개입니다.',
       description: '팀그릿에서 송출되는 영상을 저장하고 HLS 프로토콜을 사용할 수 있는 동영상 관리 시스템을 개발하였습니다.',
       period: '2022.08 ~ 2023.06',
       stack: 'Golang, FFmpeg(HLS), AWS(S3, CloudFront), GitHub Actions, Docker',
@@ -137,6 +141,7 @@ export default {
     },
     project2: {
       name: '나만의 서재',
+      badge: '사이드 프로젝트',
       description: '자신이 소유하고 있는 서적을 ISBN 바코드 등을 이용하여 등록, 관리하며, 독후감을 남기고 사용자들에게 공유할 수 있는 서비스입니다.',
       period: '2026.01 ~ 2026.02',
       stack: 'Golang, Flutter, Docker, Azure(VM · DataBase for MySQL, Cache for Redis), GitHub Actions',

@@ -133,7 +133,11 @@ export default {
   projects: {
     title: 'Projects',
     project1: {
-      name: 'VMS(Video Management System) at TeamGRIT, Inc.',
+      name: 'VMS (Video Management System)',
+      badge: 'Company Project',
+      host: 'TeamGRIT, Inc.',
+      position: 'Backend Development',
+      note: 'Internal company project; source code is private.',
       description: 'Developed a video management system that stores videos streamed by TeamGRIT and serves them over the HLS protocol.',
       period: '2022.08 ~ 2023.06',
       stack: 'Golang, FFmpeg(HLS), AWS(S3, CloudFront), GitHub Actions, Docker',
@@ -142,6 +146,7 @@ export default {
     },
     project2: {
       name: 'My Own Library',
+      badge: 'Side Project',
       description: 'A service for registering and managing the books you own via ISBN barcodes and other methods, writing book reviews, and sharing them with other users.',
       period: '2026.01 ~ 2026.02',
       stack: 'Golang, Flutter, Docker, Azure(VM · DataBase for MySQL, Cache for Redis), GitHub Actions',
