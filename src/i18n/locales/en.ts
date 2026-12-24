@@ -132,6 +132,14 @@ export default {
   },
   projects: {
     title: 'Projects',
+    project3: {
+      name: 'sign-language-translator',
+      badge: 'Company Project',
+      host: 'Alan Inc.',
+      position: 'Machine Learning Model Development',
+      description: 'Developing a machine learning-based sign language translator for hearing and deaf people',
+      stack: 'Python, PyTorch, MediaPipe, OpenCV, NumPy',
+    },
     project1: {
       name: 'VMS (Video Management System)',
       badge: 'Company Project',

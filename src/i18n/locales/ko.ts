@@ -127,6 +127,14 @@ export default {
   },
   projects: {
     title: 'Projects',
+    project3: {
+      name: 'sign-language-translator',
+      badge: '회사 프로젝트',
+      host: '(주) 앨런',
+      position: '머신러닝 모델 개발',
+      description: '비장애인과 청각장애인을 위한 머신러닝 기반 수화 번역기 개발',
+      stack: 'Python, PyTorch, MediaPipe, OpenCV, NumPy',
+    },
     project1: {
       name: 'VMS (Video Management System)',
       badge: '회사 프로젝트',
