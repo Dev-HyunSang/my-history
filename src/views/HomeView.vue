@@ -46,7 +46,7 @@
         <div>
           <img
             class="w-24 h-24 rounded-full flex-shrink-0 object-cover"
-            src="../assets/profile.jpg"
+            src="../assets/profile.png"
             :alt="t('profile.name')"
           />
         </div>
@@ -84,159 +84,15 @@
           <BriefcaseIcon class="w-5 h-5" />
           <span>{{ t('profile.linkedin') }}</span>
         </a>
-        <a
-          href="https://drive.google.com/file/d/1V9g8ykFg2B8mj5i-2vQugmuyhULxZOd3/view?usp=drivesdk"
-          class="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 rounded-lg transition-colors"
-        >
-          <DocumentTextIcon class="w-5 h-5" />
-          <span>{{ t('profile.resume') }}</span>
-        </a>
       </div>
     </header>
 
     <hr class="my-8 border-gray-300 dark:border-gray-700">
 
-    <!-- Education Section -->
+    <!-- Summary Section -->
     <section class="mb-12">
-      <h2 class="text-2xl font-bold mb-4">{{ t('education.title') }}</h2>
-      <div class="space-y-4">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('education.school1.name') }}</span>
-          </div>
-          <p class="text-gray-700 dark:text-gray-300">{{ t('education.school1.major') }}</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('education.school1.period') }}</p>
-        </div>
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('education.school2.name') }}</span>
-          </div>
-          <p class="text-gray-700 dark:text-gray-300">{{ t('education.school2.major') }}</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('education.school2.period') }}</p>
-        </div>
-      </div>
-    </section>
-
-    <hr class="my-8 border-gray-300 dark:border-gray-700">
-
-    <!-- Work Experience Section -->
-    <section class="mb-12">
-      <h2 class="text-2xl font-bold mb-4">{{ t('work.title') }}</h2>
-      <div class="space-y-6 mb-4">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('work.alan.name') }}</span>
-          </div>
-          <p class="text-gray-700 dark:text-gray-300">{{ t('work.alan.position') }}</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('work.alan.period') }}</p>
-          <router-link v-if="hasDetails('work.alan')" to="/work/alan" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
-        </div>
-      </div>
-      <div class="space-y-6 mb-4">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('work.army.name') }}</span>
-          </div>
-          <p class="text-gray-700 dark:text-gray-300">{{ t('work.army.position') }}</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('work.army.period') }}</p>
-          <div>
-            <p class="font-semibold text-m">{{ t('work.army.task1') }}</p>
-            <p class="font-semibold text-m">{{ t('work.army.task2') }}</p>
-          </div>
-          <router-link v-if="hasDetails('work.army')" to="/work/army" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
-        </div>
-      </div>
-      <div class="space-y-6">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('work.teamgrit.name') }}</span>
-          </div>
-          <p class="text-gray-700 dark:text-gray-300">{{ t('work.teamgrit.position') }}</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('work.teamgrit.period') }}</p>
-          <p class="font-semibold text-m">{{ t('work.teamgrit.task1') }}</p>
-          <p class="font-semibold text-m">{{ t('work.teamgrit.task2') }}</p>
-          <router-link v-if="hasDetails('work.teamgrit')" to="/work/teamgrit" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
-        </div>
-      </div>
-    </section>
-
-    <hr class="my-8 border-gray-300 dark:border-gray-700">
-
-    <!-- Experience Section -->
-    <section class="mb-12">
-      <h2 class="text-2xl font-bold mb-4">{{ t('experience.title') }}</h2>
-      <div class="space-y-3">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('experience.ccdc.name') }}</span>
-          </div>
-          <p class="text-m text-gray-600 dark:text-gray-400 mt-1">{{ t('experience.ccdc.host') }}</p>
-          <p class="font-semibold pt-1">{{ t('experience.ccdc.result') }}</p>
-          <router-link v-if="hasDetails('experience.ccdc')" to="/experience/ccdc" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
-        </div>
-      </div>
-      <div class="space-y-3 mt-4">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('experience.gdg.name') }}</span>
-          </div>
-          <p class="text-m text-gray-600 dark:text-gray-400 mt-1">{{ t('experience.gdg.period') }}</p>
-          <p class="font-semibold pt-1">{{ t('experience.gdg.task1') }}</p>
-          <p class="font-semibold pt-1">{{ t('experience.gdg.task2') }}</p>
-          <router-link v-if="hasDetails('experience.gdg')" to="/experience/gdg" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
-        </div>
-      </div>
-      <div class="space-y-3 mt-4">
-        <div>
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('experience.pycon_korea.name') }}</span>
-          </div>
-          <p class="text-m text-gray-600 dark:text-gray-400 mt-1">{{ t('experience.pycon_korea.period') }}</p>
-          <p class="font-semibold pt-1">{{ t('experience.pycon_korea.task1') }}</p>
-          <router-link v-if="hasDetails('experience.pycon_korea')" to="/experience/pycon_korea" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
-        </div>
-      </div>
-    </section>
-
-    <hr class="my-8 border-gray-300 dark:border-gray-700">
-
-    <!-- Projects Section -->
-    <section class="mb-12">
-      <h2 class="text-2xl font-bold mb-4">{{ t('projects.title') }}</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('projects.project1.name') }}</span>
-          </div>
-          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project1.period') }}</p>
-          <p class="text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project1.description') }}</p>
-          <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project1.stack') }}</p>
-          <div class="flex gap-2 mt-3">
-            <a v-if="t('projects.project1.github') && t('projects.project1.github') !== 'projects.project1.github'" :href="t('projects.project1.github')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
-              <CodeBracketIcon class="w-5 h-5" />
-            </a>
-            <a v-if="t('projects.project1.blog') && t('projects.project1.blog') !== 'projects.project1.blog'" :href="t('projects.project1.blog')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Blog">
-              <NewspaperIcon class="w-5 h-5" />
-            </a>
-          </div>
-        </div>
-        <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
-          <div class="flex items-center gap-2 text-xl">
-            <span class="font-semibold">{{ t('projects.project2.name') }}</span>
-          </div>
-          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project2.period') }}</p>
-          <p class="text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project2.description') }}</p>
-          <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project2.stack') }}</p>
-          <div class="flex gap-2 mt-3">
-            <a v-if="t('projects.project2.github') && t('projects.project2.github') !== 'projects.project2.github'" :href="t('projects.project2.github')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
-              <CodeBracketIcon class="w-5 h-5" />
-            </a>
-            <a v-if="t('projects.project2.blog') && t('projects.project2.blog') !== 'projects.project2.blog'" :href="t('projects.project2.blog')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Blog">
-              <NewspaperIcon class="w-5 h-5" />
-            </a>
-          </div>
-        </div>
-      </div>
+      <h2 class="text-2xl font-bold mb-4">{{ t('summary.title') }}</h2>
+      <p class="text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line">{{ t('summary.content') }}</p>
     </section>
 
     <hr class="my-8 border-gray-300 dark:border-gray-700">
@@ -292,6 +148,10 @@
             <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12c6.616 0 12-5.383 12-12S18.616 0 12 0zm0 1.144c5.995 0 10.856 4.86 10.856 10.856 0 5.995-4.86 10.856-10.856 10.856-5.996 0-10.856-4.86-10.856-10.856C1.144 6.004 6.004 1.144 12 1.144zM8.37 5.868a6.707 6.707 0 0 0-.423.005c-.983.056-1.573.517-1.735 1.472-.115.665-.096 1.348-.143 2.017-.013.35-.05.697-.115 1.038-.134.609-.397.7-.965.91l.059.058c.926.405 1.008.936 1.022 1.857.01.7-.009 1.4.025 2.1.034.478.156.911.614 1.14.317.16.694.203 1.088.22.256.013.511.005.768.005h.18v-1.028c-.349 0-.678.005-1.006-.002-.498-.01-.727-.195-.787-.69-.043-.392-.028-.79-.039-1.186-.024-.752-.039-1.503-.482-2.17-.027-.042-.048-.09-.074-.137.349-.2.607-.412.743-.72.182-.402.257-.84.278-1.278.027-.504.005-1.01.037-1.514.037-.572.306-.777.882-.82.202-.015.405-.005.61-.008h.318V5.875c-.238-.002-.46-.006-.68-.007h-.175zm7.594.005c-.339.003-.677.017-1.009.023v1.03c.354 0 .69-.007 1.027.001.5.013.72.2.776.7.046.4.028.806.04 1.21.022.744.04 1.487.456 2.162.048.076.09.156.141.247-.418.276-.637.58-.766.993-.16.498-.204 1.014-.22 1.531-.018.502-.01 1.006-.04 1.508-.035.476-.263.678-.745.705-.31.018-.624.007-.947.01v1.028c.063 0 .12.003.176.003.283 0 .568.015.849-.003.563-.036 1.07-.168 1.417-.665.2-.285.298-.618.33-.97.05-.534.044-1.073.066-1.609.035-.78.07-1.559.545-2.233l.07-.093c-.646-.301-1.023-.772-1.1-1.484-.053-.497-.041-1-.056-1.5-.017-.428-.057-.856-.206-1.268-.152-.425-.424-.715-.85-.849z" /></svg>
               Swagger
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-200">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z" /></svg>
+              PyTorch
             </span>
           </div>
         </div>
@@ -350,12 +210,197 @@
             </span>
             <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-pink-100 text-pink-800 dark:bg-pink-900 dark:text-pink-200">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L1.5 4.5v6c0 5.55 4.5 10.74 10.5 12 6-1.26 10.5-6.45 10.5-12v-6L12 0zm0 2.18l8.5 3.64v4.68c0 4.54-3.62 8.79-8.5 9.94-4.88-1.15-8.5-5.4-8.5-9.94V5.82L12 2.18z" /></svg>
-              UTM/TMS/IPS/IDS
+              AhnLab UTM
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-pink-100 text-pink-800 dark:bg-pink-900 dark:text-pink-200">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L1.5 4.5v6c0 5.55 4.5 10.74 10.5 12 6-1.26 10.5-6.45 10.5-12v-6L12 0zm0 2.18l8.5 3.64v4.68c0 4.54-3.62 8.79-8.5 9.94-4.88-1.15-8.5-5.4-8.5-9.94V5.82L12 2.18z" /></svg>
+              AhnLab TMS
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-pink-100 text-pink-800 dark:bg-pink-900 dark:text-pink-200">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L1.5 4.5v6c0 5.55 4.5 10.74 10.5 12 6-1.26 10.5-6.45 10.5-12v-6L12 0zm0 2.18l8.5 3.64v4.68c0 4.54-3.62 8.79-8.5 9.94-4.88-1.15-8.5-5.4-8.5-9.94V5.82L12 2.18z" /></svg>
+              AhnLab IPS·IDS
             </span>
             <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-pink-100 text-pink-800 dark:bg-pink-900 dark:text-pink-200">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L1.5 4.5v6c0 5.55 4.5 10.74 10.5 12 6-1.26 10.5-6.45 10.5-12v-6L12 0zm0 2.18l8.5 3.64v4.68c0 4.54-3.62 8.79-8.5 9.94-4.88-1.15-8.5-5.4-8.5-9.94V5.82L12 2.18z" /></svg>
               Genian NAC
             </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-gray-300 dark:border-gray-700">
+
+    <!-- Work Experience Section -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">{{ t('work.title') }}</h2>
+      <div class="space-y-6 mb-4">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('work.alan.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            <a v-if="companyUrl('work.alan')" :href="companyUrl('work.alan')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('work.alan.name') }}</a><template v-else>{{ t('work.alan.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('work.alan.period') }}</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('profile.email') }} - <a :href="`mailto:${t('work.alan.email')}`" class="underline hover:opacity-70">{{ t('work.alan.email') }}</a></p>
+          <p v-for="(task, i) in tasks('work.alan')" :key="i" class="text-base font-medium leading-relaxed pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('work.alan')" to="/work/alan" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+        </div>
+      </div>
+      <div class="space-y-6 mb-4">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('work.army.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            <a v-if="companyUrl('work.army')" :href="companyUrl('work.army')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('work.army.name') }}</a><template v-else>{{ t('work.army.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('work.army.period') }}</p>
+          <p v-for="(task, i) in tasks('work.army')" :key="i" class="text-base font-medium leading-relaxed pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('work.army')" to="/work/army" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('work.teamgrit.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            <a v-if="companyUrl('work.teamgrit')" :href="companyUrl('work.teamgrit')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('work.teamgrit.name') }}</a><template v-else>{{ t('work.teamgrit.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('work.teamgrit.period') }}</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('profile.email') }} - {{ t('work.teamgrit.email') }} {{ t('work.teamgrit.emailExpired') }}</p>
+          <p v-for="(task, i) in tasks('work.teamgrit')" :key="i" class="text-base font-medium leading-relaxed pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('work.teamgrit')" to="/work/teamgrit" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-gray-300 dark:border-gray-700">
+
+    <!-- Education Section -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">{{ t('education.title') }}</h2>
+      <div class="space-y-4">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('education.school2.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            {{ t('education.school2.major') }}, <a v-if="companyUrl('education.school2')" :href="companyUrl('education.school2')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('education.school2.name') }}</a><template v-else>{{ t('education.school2.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('education.school2.period') }}</p>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('education.school1.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            {{ t('education.school1.major') }}, <a v-if="companyUrl('education.school1')" :href="companyUrl('education.school1')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('education.school1.name') }}</a><template v-else>{{ t('education.school1.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('education.school1.period') }}</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-gray-300 dark:border-gray-700">
+
+    <!-- Experience Section -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">{{ t('experience.title') }}</h2>
+      <div class="space-y-3">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('experience.pycon_korea.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            <a v-if="companyUrl('experience.pycon_korea')" :href="companyUrl('experience.pycon_korea')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.pycon_korea.name') }}</a><template v-else>{{ t('experience.pycon_korea.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('experience.pycon_korea.period') }}</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('profile.email') }} - <template v-for="(mail, i) in t('experience.pycon_korea.email').split(' & ')" :key="mail"><template v-if="i"> & </template><a :href="`mailto:${mail}`" class="underline hover:opacity-70">{{ mail }}</a></template></p>
+          <p v-for="(task, i) in tasks('experience.pycon_korea')" :key="i" class="text-base font-medium leading-relaxed pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('experience.pycon_korea')" to="/experience/pycon_korea" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+        </div>
+      </div>
+      <div class="space-y-3 mt-4">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('experience.cce2025.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            <a v-if="companyUrl('experience.cce2025')" :href="companyUrl('experience.cce2025')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.cce2025.name') }}</a><template v-else>{{ t('experience.cce2025.name') }}</template>
+          </p>
+          <p v-for="(task, i) in tasks('experience.cce2025')" :key="i" class="text-base font-medium leading-relaxed pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('experience.cce2025')" to="/experience/cce2025" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+        </div>
+      </div>
+      <div class="space-y-3 mt-4">
+        <div>
+          <div class="flex items-center gap-2 text-xl">
+            <span class="font-semibold">{{ t('experience.gdg-golang-korea.position') }}</span>
+          </div>
+          <p class="text-gray-700 dark:text-gray-300">
+            <a v-if="companyUrl('experience.gdg-golang-korea')" :href="companyUrl('experience.gdg-golang-korea')" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-70">{{ t('experience.gdg-golang-korea.name') }}</a><template v-else>{{ t('experience.gdg-golang-korea.name') }}</template>
+          </p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">{{ t('experience.gdg-golang-korea.period') }}</p>
+          <p v-for="(task, i) in tasks('experience.gdg-golang-korea')" :key="i" class="text-base font-medium leading-relaxed pt-1">{{ task }}</p>
+          <router-link v-if="hasDetails('experience.gdg-golang-korea')" to="/experience/gdg-golang-korea" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-8 border-gray-300 dark:border-gray-700">
+
+    <!-- Projects Section -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4">{{ t('projects.title') }}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
+          <span class="inline-block mb-2 px-2 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">{{ t('projects.project3.badge') }}</span>
+          <div class="flex items-center gap-2 text-lg">
+            <span class="font-semibold">{{ t('projects.project3.name') }}</span>
+          </div>
+          <p class="text-sm text-gray-700 dark:text-gray-300">{{ t('projects.project3.host') }} · {{ t('projects.project3.position') }}</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project3.description') }}</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project3.stack') }}</p>
+        </div>
+        <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
+          <span class="inline-block mb-2 px-2 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300">{{ t('projects.project2.badge') }}</span>
+          <div class="flex items-center gap-2 text-lg">
+            <span class="font-semibold">{{ t('projects.project2.name') }}</span>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project2.period') }}</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project2.description') }}</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project2.stack') }}</p>
+          <router-link v-if="projectDetails.project2" to="/projects/project2" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+          <div class="flex gap-2 mt-3">
+            <a v-if="t('projects.project2.github') && t('projects.project2.github') !== 'projects.project2.github'" :href="t('projects.project2.github')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
+              <CodeBracketIcon class="w-5 h-5" />
+            </a>
+            <a v-if="t('projects.project2.blog') && t('projects.project2.blog') !== 'projects.project2.blog'" :href="t('projects.project2.blog')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Blog">
+              <NewspaperIcon class="w-5 h-5" />
+            </a>
+          </div>
+        </div>
+        <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
+          <span class="inline-block mb-2 px-2 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">{{ t('projects.project1.badge') }}</span>
+          <div class="flex items-center gap-2 text-lg">
+            <span class="font-semibold">{{ t('projects.project1.name') }}</span>
+          </div>
+          <p class="text-sm text-gray-700 dark:text-gray-300">{{ t('projects.project1.host') }} · {{ t('projects.project1.position') }}</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project1.period') }}</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project1.description') }}</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project1.stack') }}</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project1.note') }}</p>
+          <router-link v-if="projectDetails.project1" to="/projects/project1" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
+          <div class="flex gap-2 mt-3">
+            <a v-if="t('projects.project1.github') && t('projects.project1.github') !== 'projects.project1.github'" :href="t('projects.project1.github')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
+              <CodeBracketIcon class="w-5 h-5" />
+            </a>
+            <a v-if="t('projects.project1.blog') && t('projects.project1.blog') !== 'projects.project1.blog'" :href="t('projects.project1.blog')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Blog">
+              <NewspaperIcon class="w-5 h-5" />
+            </a>
           </div>
         </div>
       </div>
@@ -382,10 +427,10 @@ import {
   CodeBracketIcon,
   EnvelopeIcon,
   BriefcaseIcon,
-  DocumentTextIcon,
   SunIcon,
   MoonIcon,
 } from '@heroicons/vue/24/outline';
+import PROJECT_DETAILS from '../projectDetails';
 
 @Options({
   components: {
@@ -393,13 +438,14 @@ import {
     CodeBracketIcon,
     EnvelopeIcon,
     BriefcaseIcon,
-    DocumentTextIcon,
     SunIcon,
     MoonIcon,
   },
 })
 export default class HomeView extends Vue {
   isDark = false;
+
+  projectDetails = PROJECT_DETAILS;
 
   mounted() {
     this.isDark = document.documentElement.classList.contains('dark');
@@ -428,6 +474,18 @@ export default class HomeView extends Vue {
   hasDetails(key: string): boolean {
     const details = this.$tm(`${key}.details`) as unknown;
     return Array.isArray(details) && details.length > 0;
+  }
+
+  // 로케일 <section>.<id>.url 원문. $t는 URL의 @·| 를 메시지 문법으로 해석하므로 $tm 사용
+  companyUrl(key: string): string {
+    const url = this.$tm(`${key}.url`) as unknown;
+    return typeof url === 'string' ? url : '';
+  }
+
+  // 로케일 <section>.<id>.tasks 배열. $tm은 원문을 주므로 $rt로 {'@'} 같은 문법을 렌더링
+  tasks(key: string): string[] {
+    const items = this.$tm(`${key}.tasks`) as unknown;
+    return Array.isArray(items) ? items.map((item) => this.$rt(item)) : [];
   }
 
   changeLanguage(lang: string): void {

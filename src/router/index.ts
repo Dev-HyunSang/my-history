@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory, RouteRecordRaw } from 'vue-router';
 import HomeView from '../views/HomeView.vue';
 import WorkDetailView from '../views/WorkDetailView.vue';
+import PROJECT_DETAILS from '../projectDetails';
 
 const routes: Array<RouteRecordRaw> = [
   {
@@ -14,9 +15,15 @@ const routes: Array<RouteRecordRaw> = [
     component: WorkDetailView,
   },
   {
-    path: '/:section(experience)/:id(ccdc|gdg|pycon_korea)',
+    path: '/:section(experience)/:id(cce2025|gdg-golang-korea|pycon_korea)',
     name: 'experience-detail',
     component: WorkDetailView,
+  },
+  {
+    path: '/:section(projects)/:id(project1|project2)',
+    name: 'project-detail',
+    component: WorkDetailView,
+    beforeEnter: (to) => PROJECT_DETAILS[to.params.id as string] || { path: '/' },
   },
 ];
 
