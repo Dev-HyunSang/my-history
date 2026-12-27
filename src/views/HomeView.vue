@@ -153,6 +153,18 @@
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z" /></svg>
               PyTorch
             </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z" /></svg>
+              NumPy
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M11.8992.8525C8.735.8525 6.17 3.4175 6.17 6.5817c0 2.102 1.1321 3.9398 2.8198 4.9366l1.6412-2.7849c.0411-.0699.0176-.1593-.0495-.2048-.6233-.4227-1.0328-1.137-1.0328-1.947 0-1.298 1.0524-2.3504 2.3505-2.3504 1.2981 0 2.3505 1.0524 2.3505 2.3505 0 .8098-.4095 1.5242-1.0328 1.947-.0671.0454-.0907.1348-.0495.2047l1.6414 2.785c1.6878-.9969 2.8199-2.8346 2.8199-4.9367 0-3.1642-2.5653-5.7292-5.7295-5.7292zm-6.17 10.8366C2.565 11.6891 0 14.2541 0 17.4183c0 3.1642 2.565 5.7292 5.7292 5.7292 3.1798 0 5.8074-2.6995 5.7275-5.8762H8.2313c-.0847 0-.1513.0717-.1519.1564-.0082 1.266-1.0644 2.3411-2.3502 2.3411-1.2981 0-2.3505-1.0524-2.3505-2.3505 0-1.2982 1.0524-2.3505 2.3505-2.3505.34 0 .663.0724.9547.2022.0713.0318.1566.0077.1962-.0595l1.6464-2.7935c-.8273-.4636-1.7815-.7279-2.7973-.7279zm15.4424.7614l-1.6366 2.7878c-.041.07-.0172.1594.05.2048.624.4217 1.0348 1.1354 1.0363 1.9452.0022 1.298-1.0483 2.352-2.3465 2.3542-1.298.0023-2.3523-1.0482-2.3545-2.3462-.0015-.8098.4068-1.5248 1.0294-1.9486.067-.0457.0905-.1353.0492-.2051l-1.6464-2.7818c-1.6859.9998-2.8146 2.8394-2.811 4.9415.0056 3.1641 2.575 5.7248 5.7393 5.7192 3.1641-.0054 5.7246-2.575 5.7192-5.7392-.0037-2.1022-1.139-3.938-2.8284-4.9318z" /></svg>
+              OpenCV
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-cyan-100 text-cyan-800 dark:bg-cyan-900 dark:text-cyan-200">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M2.182 0C1 0 .037.94.002 2.114L0 2.182v6.545a2.182 2.182 0 0 0 4.364 0V2.182A2.182 2.182 0 0 0 2.182 0Zm6.545 0c-1.182 0-2.145.94-2.18 2.114l-.002.068v13.09a2.182 2.182 0 0 0 4.364 0V2.183A2.182 2.182 0 0 0 8.727 0Zm6.546 0a2.182 2.182 0 0 0-2.182 2.182 2.182 2.182 0 0 0 2.182 2.182 2.182 2.182 0 0 0 2.182-2.182A2.182 2.182 0 0 0 15.273 0Zm6.545 0c-1.182 0-2.145.94-2.18 2.114l-.002.068v19.636a2.182 2.182 0 0 0 4.364 0V2.182A2.182 2.182 0 0 0 21.818 0Zm-6.545 6.545c-1.183 0-2.145.94-2.181 2.114l-.001.068v13.091a2.182 2.182 0 0 0 4.364 0V8.728a2.182 2.182 0 0 0-2.182-2.183zM2.182 13.091c-1.182 0-2.145.94-2.18 2.114L0 15.273v6.545a2.182 2.182 0 0 0 4.364 0v-6.545a2.182 2.182 0 0 0-2.182-2.182zm6.545 6.545a2.182 2.182 0 0 0-2.182 2.182A2.182 2.182 0 0 0 8.727 24a2.182 2.182 0 0 0 2.182-2.182 2.182 2.182 0 0 0-2.182-2.182Z" /></svg>
+              MediaPipe
+            </span>
           </div>
         </div>
         <div>
@@ -362,8 +374,15 @@
             <span class="font-semibold">{{ t('projects.project3.name') }}</span>
           </div>
           <p class="text-sm text-gray-700 dark:text-gray-300">{{ t('projects.project3.host') }} · {{ t('projects.project3.position') }}</p>
-          <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project3.description') }}</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project3.stack') }}</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project3.period') }}</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 mt-2 whitespace-pre-line">{{ t('projects.project3.description') }}</p>
+          <div class="flex flex-wrap gap-1.5 mt-3">
+            <span v-for="tech in stack('projects.project3')" :key="tech.name" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium" :class="tech.color">
+              <svg v-if="tech.icon" class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path :d="tech.icon" /></svg>
+              {{ tech.name }}
+            </span>
+          </div>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project3.note') }}</p>
         </div>
         <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
           <span class="inline-block mb-2 px-2 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300">{{ t('projects.project2.badge') }}</span>
@@ -372,7 +391,12 @@
           </div>
           <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project2.period') }}</p>
           <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project2.description') }}</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project2.stack') }}</p>
+          <div class="flex flex-wrap gap-1.5 mt-3">
+            <span v-for="tech in stack('projects.project2')" :key="tech.name" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium" :class="tech.color">
+              <svg v-if="tech.icon" class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path :d="tech.icon" /></svg>
+              {{ tech.name }}
+            </span>
+          </div>
           <router-link v-if="projectDetails.project2" to="/projects/project2" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
           <div class="flex gap-2 mt-3">
             <a v-if="t('projects.project2.github') && t('projects.project2.github') !== 'projects.project2.github'" :href="t('projects.project2.github')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
@@ -391,7 +415,12 @@
           <p class="text-sm text-gray-700 dark:text-gray-300">{{ t('projects.project1.host') }} · {{ t('projects.project1.position') }}</p>
           <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project1.period') }}</p>
           <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project1.description') }}</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project1.stack') }}</p>
+          <div class="flex flex-wrap gap-1.5 mt-3">
+            <span v-for="tech in stack('projects.project1')" :key="tech.name" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium" :class="tech.color">
+              <svg v-if="tech.icon" class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path :d="tech.icon" /></svg>
+              {{ tech.name }}
+            </span>
+          </div>
           <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">{{ t('projects.project1.note') }}</p>
           <router-link v-if="projectDetails.project1" to="/projects/project1" class="inline-block mt-2 text-sm underline text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">{{ t('work.viewDetails') }}</router-link>
           <div class="flex gap-2 mt-3">
@@ -401,6 +430,20 @@
             <a v-if="t('projects.project1.blog') && t('projects.project1.blog') !== 'projects.project1.blog'" :href="t('projects.project1.blog')" target="_blank" rel="noopener noreferrer" class="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Blog">
               <NewspaperIcon class="w-5 h-5" />
             </a>
+          </div>
+        </div>
+        <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-4">
+          <span class="inline-block mb-2 px-2 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300">{{ t('projects.project4.badge') }}</span>
+          <div class="flex items-center gap-2 text-lg">
+            <span class="font-semibold">{{ t('projects.project4.name') }}</span>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('projects.project4.period') }}</p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">{{ t('projects.project4.description') }}</p>
+          <div class="flex flex-wrap gap-1.5 mt-3">
+            <span v-for="tech in stack('projects.project4')" :key="tech.name" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium" :class="tech.color">
+              <svg v-if="tech.icon" class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path :d="tech.icon" /></svg>
+              {{ tech.name }}
+            </span>
           </div>
         </div>
       </div>
@@ -431,6 +474,7 @@ import {
   MoonIcon,
 } from '@heroicons/vue/24/outline';
 import PROJECT_DETAILS from '../projectDetails';
+import TECH_BADGES from '../techBadges';
 
 @Options({
   components: {
@@ -486,6 +530,14 @@ export default class HomeView extends Vue {
   tasks(key: string): string[] {
     const items = this.$tm(`${key}.tasks`) as unknown;
     return Array.isArray(items) ? items.map((item) => this.$rt(item)) : [];
+  }
+
+  // 로케일 <section>.<id>.stack을 쉼표로 나눈 배열. 괄호 안 쉼표(예: AWS(S3, CloudFront))는 나누지 않는다
+  stack(key: string): { name: string; color: string; icon: string }[] {
+    return this.$t(`${key}.stack`).split(/,\s*(?![^(]*\))/).map((name) => ({
+      name,
+      ...(TECH_BADGES[name.split('(')[0]] || { color: 'bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-200', icon: '' }),
+    }));
   }
 
   changeLanguage(lang: string): void {
