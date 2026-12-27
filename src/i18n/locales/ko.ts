@@ -128,12 +128,14 @@ export default {
   projects: {
     title: 'Projects',
     project3: {
-      name: 'sign-language-translator',
+      name: 'Sign Language Translator',
       badge: '회사 프로젝트',
       host: '(주) 앨런',
       position: '머신러닝 모델 개발',
-      description: '비장애인과 청각장애인을 위한 머신러닝 기반 수화 번역기 개발',
+      description: '비장애인과 청각장애인의 소통을 돕는 머신러닝 기반 수화 번역기 개발\n• 비장애인: 전달할 내용을 음성 또는 타이핑으로 입력\n• 청각장애인: 웹캠으로 수화를 인식해 자막 또는 음성(TTS)으로 전달',
+      period: '2026.09 ~ 현재',
       stack: 'Python, PyTorch, MediaPipe, OpenCV, NumPy',
+      note: '사내 프로젝트로 코드는 비공개입니다.',
     },
     project1: {
       name: 'VMS (Video Management System)',
@@ -155,6 +157,13 @@ export default {
       stack: 'Golang, Flutter, Docker, Azure(VM · DataBase for MySQL, Cache for Redis), GitHub Actions',
       github: 'https://github.com/dev-hyunsang/my-own-library-backend',
       blog: 'https://blog.hyunsang.dev/posts/%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%82%98%EB%A7%8C%EC%9D%98-%EC%84%9C%EC%9E%AC/',
+    },
+    project4: {
+      name: 'My Home Lab',
+      badge: '개인 프로젝트',
+      description: 'Proxmox 가상화 환경에서 OPNsense로 네트워크를 구성하고 Docker로 서비스를 운영하며, 메트릭과 로그를 수집해 Grafana로 모니터링하는 개인 홈랩입니다.',
+      period: '2026.12 ~ 현재',
+      stack: 'Proxmox, OPNsense, AdGuard Home(DNS), Tailscale, Docker, Grafana, Prometheus, Loki, ClickHouse, GitHub Actions, 1Password',
     },
   },
   skills: {

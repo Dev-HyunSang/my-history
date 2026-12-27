@@ -133,12 +133,14 @@ export default {
   projects: {
     title: 'Projects',
     project3: {
-      name: 'sign-language-translator',
+      name: 'Sign Language Translator',
       badge: 'Company Project',
       host: 'Alan Inc.',
       position: 'Machine Learning Model Development',
-      description: 'Developing a machine learning-based sign language translator for hearing and deaf people',
+      description: 'Developing a machine learning-based sign language translator that helps hearing and deaf people communicate\n• Hearing users: enter their message by speaking or typing\n• Deaf users: sign to a webcam, and the recognized signs are delivered as subtitles or speech (TTS)',
+      period: '2026.09 ~ Present',
       stack: 'Python, PyTorch, MediaPipe, OpenCV, NumPy',
+      note: 'Internal company project; source code is private.',
     },
     project1: {
       name: 'VMS (Video Management System)',
@@ -160,6 +162,13 @@ export default {
       stack: 'Golang, Flutter, Docker, Azure(VM · DataBase for MySQL, Cache for Redis), GitHub Actions',
       github: 'https://github.com/dev-hyunsang/my-own-library-backend',
       blog: 'https://blog.hyunsang.dev/posts/%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%82%98%EB%A7%8C%EC%9D%98-%EC%84%9C%EC%9E%AC/',
+    },
+    project4: {
+      name: 'My Home Lab',
+      badge: 'Personal Project',
+      description: 'A personal home lab running on Proxmox virtualization, with OPNsense for networking, Docker for running services, and Grafana for monitoring collected metrics and logs.',
+      period: '2026.12 ~ Present',
+      stack: 'Proxmox, OPNsense, AdGuard Home(DNS), Tailscale, Docker, Grafana, Prometheus, Loki, ClickHouse, GitHub Actions, 1Password',
     },
   },
   skills: {
